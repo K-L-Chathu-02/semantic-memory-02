@@ -1,0 +1,14 @@
+PyMuPDF>=1.24
+psycopg[binary]>=3.1
+pgvector>=0.3
+numpy>=1.26
+sentence-transformers>=3.0
+python-dotenv>=1.0
+requests>=2.31
+tqdm>=4.66
+openai>=1.40
+# anthropic>=0.40            # only if LLM_PROVIDER=anthropic
+# --- Phase 2 only ---
+# torch
+# Pillow
+# colpali-engine
